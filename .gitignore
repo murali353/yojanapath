@@ -1,0 +1,16 @@
+# Ignore Environment Variables and Secret Keys
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python / SQLite
+__pycache__/
+*.pyc
+*.db
+scholarships_supabase.db
+
+# Node / Build Outputs
+node_modules/
+dist/
+build/
